@@ -2,6 +2,7 @@
 name = "phys250"
 version = "0.1.0"
 description = "Phys 250 Final Presentation"
+readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
     "imageio-ffmpeg>=0.6.0",

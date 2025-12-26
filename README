@@ -1,0 +1,9 @@
+This project uses uv as its package manager. Install uv and then run uv sync to install dependencies.
+
+./open_slides.sh will compile and open the slides.
+./open_precompiled_slides.sh will open the most recently compiled slides.
+./export_pptx.sh will export the most recently compiled slides as a .pptx file.
+
+Note that everything should be rendered with the cairo renderer except for the DeviceFabrication class, which should be rendered with opengl. the .sh scripts here take care of that.
+
+For editing, it is useful to only recompile the class you're currently working on. This can be done with `uv run manim -qm main.py DeviceFabrication --renderer=opengl`. Where here DeviceFabrication is the name of the scene I'm exporting. Note that scenes other than DeviceFabrication should leave --renderer blank.
