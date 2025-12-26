@@ -1,0 +1,10 @@
+[project]
+name = "phys250"
+version = "0.1.0"
+description = "Phys 250 Final Presentation"
+requires-python = ">=3.11"
+dependencies = [
+    "imageio-ffmpeg>=0.6.0",
+    "manim>=0.19.1",
+    "manim-slides>=5.5.2",
+]
